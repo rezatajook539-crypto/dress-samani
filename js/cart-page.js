@@ -69,6 +69,8 @@
       imgLink.href = href;
       const img = document.createElement('img');
       img.src = item.img;
+      img.loading = 'lazy';
+      img.decoding = 'async';
       img.alt = name;
       img.loading = 'lazy';
       imgLink.append(img);
