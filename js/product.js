@@ -5,7 +5,7 @@ window.PRODUCTS = {
   'set': {
     name: 'Pink Zip Hoodie Set',
     price: 300,
-    images: ['../pic/set.jpg'],
+    images: ['../pic/optimized/set.webp'],
     description: 'A soft pink zip hoodie with grey sweatpants. A cozy, relaxed set for everyday wear.',
     details: [['Material', 'SAMPLE: cotton fleece'], ['Fit', 'Oversized'], ['Care', 'SAMPLE: machine wash cold']],
     set: ['Pink zip hoodie', 'Grey sweatpants'],
@@ -20,7 +20,7 @@ window.PRODUCTS = {
   'set1 (2)': {
     name: 'Black Zip Hoodie Set',
     price: 300,
-    images: ['../pic/set1 (2).jpg'],
+    images: ['../pic/optimized/set1 (2).webp'],
     description: 'A black zip hoodie with grey sweatpants. Clean, simple and easy to style.',
     details: [['Material', 'SAMPLE: cotton fleece'], ['Fit', 'Oversized'], ['Care', 'SAMPLE: machine wash cold']],
     set: ['Black zip hoodie', 'Grey sweatpants'],
@@ -35,7 +35,7 @@ window.PRODUCTS = {
   'set1 (3)': {
     name: 'Brown Zip Hoodie Set',
     price: 300,
-    images: ['../pic/set1 (3).jpg'],
+    images: ['../pic/optimized/set1 (3).webp'],
     description: 'A chocolate brown zip hoodie with grey sweatpants. A warm, earthy casual set.',
     details: [['Material', 'SAMPLE: cotton fleece'], ['Fit', 'Oversized'], ['Care', 'SAMPLE: machine wash cold']],
     set: ['Brown zip hoodie', 'Grey sweatpants'],
@@ -50,7 +50,7 @@ window.PRODUCTS = {
   'set1 (4)': {
     name: 'Brown Off-Shoulder Set',
     price: 310,
-    images: ['../pic/set1 (4).jpg'],
+    images: ['../pic/optimized/set1 (4).webp'],
     description: 'A brown off-shoulder sweatshirt with matching wide-leg brown trousers. A relaxed, modern two-piece.',
     details: [['Material', 'SAMPLE: cotton fleece'], ['Fit', 'Relaxed'], ['Care', 'SAMPLE: machine wash cold']],
     set: ['Brown sweatshirt', 'Brown wide-leg trousers'],
@@ -65,7 +65,7 @@ window.PRODUCTS = {
   'set1 (5)': {
     name: 'Black Off-Shoulder Set',
     price: 310,
-    images: ['../pic/set1 (5).jpg'],
+    images: ['../pic/optimized/set1 (5).webp'],
     description: 'A black off-shoulder sweatshirt with wide black trousers and a drawstring waist. Simple and comfortable.',
     details: [['Material', 'SAMPLE: cotton fleece'], ['Fit', 'Relaxed'], ['Care', 'SAMPLE: machine wash cold']],
     set: ['Black sweatshirt', 'Black wide-leg trousers'],
@@ -80,7 +80,7 @@ window.PRODUCTS = {
   'set1 (6)': {
     name: 'Navy Off-Shoulder Set',
     price: 310,
-    images: ['../pic/set1 (6).jpg'],
+    images: ['../pic/optimized/set1 (6).webp'],
     description: 'A navy off-shoulder sweatshirt with wide navy trousers. A calm, matching two-piece.',
     details: [['Material', 'SAMPLE: cotton fleece'], ['Fit', 'Relaxed'], ['Care', 'SAMPLE: machine wash cold']],
     set: ['Navy sweatshirt', 'Navy wide-leg trousers'],
@@ -95,7 +95,7 @@ window.PRODUCTS = {
   'set1 (7)': {
     name: 'Grey Hoodie Set',
     price: 290,
-    images: ['../pic/set1 (7).jpg'],
+    images: ['../pic/optimized/set1 (7).webp'],
     description: 'A grey zip hoodie with matching grey sweatpants. A classic, comfortable tracksuit look.',
     details: [['Material', 'SAMPLE: cotton fleece'], ['Fit', 'Relaxed'], ['Care', 'SAMPLE: machine wash cold']],
     set: ['Grey hoodie', 'Grey sweatpants'],
@@ -110,7 +110,7 @@ window.PRODUCTS = {
   'set1 (8)': {
     name: 'White Graphic Hoodie Set',
     price: 320,
-    images: ['../pic/set1 (8).jpg'],
+    images: ['../pic/optimized/set1 (8).webp'],
     description: 'A white hoodie with a red front and back graphic, worn with wide grey sweatpants.',
     details: [['Material', 'SAMPLE: cotton fleece'], ['Fit', 'Oversized'], ['Care', 'SAMPLE: wash inside out']],
     set: ['White graphic hoodie', 'Grey wide sweatpants'],
@@ -125,7 +125,7 @@ window.PRODUCTS = {
   'set1 (9)': {
     name: 'Burgundy Graphic Sweatshirt Set',
     price: 320,
-    images: ['../pic/set1 (9).jpg'],
+    images: ['../pic/optimized/set1 (9).webp'],
     description: 'A burgundy sweatshirt with a front and back print, paired with wide grey sweatpants.',
     details: [['Material', 'SAMPLE: cotton fleece'], ['Fit', 'Oversized'], ['Care', 'SAMPLE: wash inside out']],
     set: ['Burgundy sweatshirt', 'Grey wide sweatpants'],
@@ -140,7 +140,7 @@ window.PRODUCTS = {
   'set1 (10)': {
     name: 'Black Graphic Sweatshirt Set',
     price: 320,
-    images: ['../pic/set1 (10).jpg'],
+    images: ['../pic/optimized/set1 (10).webp'],
     description: 'A black sweatshirt with a front and back print, worn with wide grey sweatpants.',
     details: [['Material', 'SAMPLE: cotton fleece'], ['Fit', 'Oversized'], ['Care', 'SAMPLE: wash inside out']],
     set: ['Black sweatshirt', 'Grey wide sweatpants'],
@@ -155,7 +155,7 @@ window.PRODUCTS = {
   'set1 (11)': {
     name: 'Black Striped Tracksuit',
     price: 350,
-    images: ['../pic/set1 (11).jpg'],
+    images: ['../pic/optimized/set1 (11).webp'],
     description: 'A black zip track jacket with white stripes down the sleeves and matching trousers.',
     details: [['Material', 'SAMPLE: polyester blend'], ['Fit', 'Regular'], ['Care', 'SAMPLE: machine wash cold']],
     set: ['Black track jacket', 'Black striped trousers'],
@@ -170,7 +170,7 @@ window.PRODUCTS = {
   'set1 (12)': {
     name: 'Brown Striped Tracksuit',
     price: 350,
-    images: ['../pic/set1 (12).jpg'],
+    images: ['../pic/optimized/set1 (12).webp'],
     description: 'A dark brown track jacket and trousers with white side stripes. A retro sporty set.',
     details: [['Material', 'SAMPLE: polyester blend'], ['Fit', 'Regular'], ['Care', 'SAMPLE: machine wash cold']],
     set: ['Brown track jacket', 'Brown striped trousers'],
@@ -185,7 +185,7 @@ window.PRODUCTS = {
   'set1 (13)': {
     name: 'Grey Striped Tracksuit',
     price: 350,
-    images: ['../pic/set1 (13).jpg'],
+    images: ['../pic/optimized/set1 (13).webp'],
     description: 'A grey track jacket and wide trousers with white side stripes. Clean and sporty.',
     details: [['Material', 'SAMPLE: polyester blend'], ['Fit', 'Regular'], ['Care', 'SAMPLE: machine wash cold']],
     set: ['Grey track jacket', 'Grey striped trousers'],
@@ -200,7 +200,7 @@ window.PRODUCTS = {
   'set1 (14)': {
     name: 'White Top & Red Striped Pants',
     price: 330,
-    images: ['../pic/set1 (14).jpg'],
+    images: ['../pic/optimized/set1 (14).webp'],
     description: 'A white top paired with wide red trousers with white side stripes. A bold, sporty combination.',
     details: [['Material', 'SAMPLE: polyester blend'], ['Fit', 'Wide leg'], ['Care', 'SAMPLE: machine wash cold']],
     set: ['White top', 'Red striped wide trousers'],
@@ -215,7 +215,7 @@ window.PRODUCTS = {
   'set1 (15)': {
     name: 'Light Blue Hoodie & Navy Pants',
     price: 330,
-    images: ['../pic/set1 (15).jpg'],
+    images: ['../pic/optimized/set1 (15).webp'],
     description: 'A light blue hoodie with navy wide trousers that have white side stripes. Fresh and sporty.',
     details: [['Material', 'SAMPLE: cotton blend'], ['Fit', 'Relaxed'], ['Care', 'SAMPLE: machine wash cold']],
     set: ['Light blue hoodie', 'Navy striped trousers'],
@@ -230,7 +230,7 @@ window.PRODUCTS = {
   'set1 (16)': {
     name: 'Pink Hoodie & Striped Pants',
     price: 330,
-    images: ['../pic/set1 (16).jpg'],
+    images: ['../pic/optimized/set1 (16).webp'],
     description: 'A pink hoodie paired with dark wide trousers with side stripes. A playful, sporty look.',
     details: [['Material', 'SAMPLE: cotton blend'], ['Fit', 'Relaxed'], ['Care', 'SAMPLE: machine wash cold']],
     set: ['Pink hoodie', 'Dark striped trousers'],
@@ -245,7 +245,7 @@ window.PRODUCTS = {
   'set1 (17)': {
     name: 'Cream Graphic Sweatshirt & Black Pants',
     price: 310,
-    images: ['../pic/set1 (17).jpg'],
+    images: ['../pic/optimized/set1 (17).webp'],
     description: 'A cream sweatshirt with a printed front, worn with loose black sweatpants.',
     details: [['Material', 'SAMPLE: cotton fleece'], ['Fit', 'Oversized'], ['Care', 'SAMPLE: wash inside out']],
     set: ['Cream sweatshirt', 'Black sweatpants'],
@@ -260,7 +260,7 @@ window.PRODUCTS = {
   'set1 (18)': {
     name: 'Cream Sweatshirt & Brown Pants',
     price: 310,
-    images: ['../pic/set1 (18).jpg'],
+    images: ['../pic/optimized/set1 (18).webp'],
     description: 'A cream printed sweatshirt with brown sweatpants. A warm, neutral set.',
     details: [['Material', 'SAMPLE: cotton fleece'], ['Fit', 'Oversized'], ['Care', 'SAMPLE: wash inside out']],
     set: ['Cream sweatshirt', 'Brown sweatpants'],
@@ -275,7 +275,7 @@ window.PRODUCTS = {
   'set1 (19)': {
     name: 'Black Track Jacket Set',
     price: 360,
-    images: ['../pic/set1 (19).jpg'],
+    images: ['../pic/optimized/set1 (19).webp'],
     description: 'A black track jacket with red and white stripes, worn with black wide trousers. A street-style sporty look.',
     details: [['Material', 'SAMPLE: polyester blend'], ['Fit', 'Regular'], ['Care', 'SAMPLE: machine wash cold']],
     set: ['Black track jacket', 'Black trousers'],
@@ -290,7 +290,7 @@ window.PRODUCTS = {
   'set1 (20)': {
     name: 'Retro Track Jacket & Striped Pants',
     price: 370,
-    images: ['../pic/set1 (20).jpg'],
+    images: ['../pic/optimized/set1 (20).webp'],
     description: 'A black, red and white retro track jacket with striped trousers. Bold and sporty.',
     details: [['Material', 'SAMPLE: polyester blend'], ['Fit', 'Regular'], ['Care', 'SAMPLE: machine wash cold']],
     set: ['Retro track jacket', 'Striped trousers'],
@@ -305,7 +305,7 @@ window.PRODUCTS = {
   'set1 (21)': {
     name: 'Cream Half-Zip & Pink Pants',
     price: 320,
-    images: ['../pic/set1 (21).jpg'],
+    images: ['../pic/optimized/set1 (21).webp'],
     description: 'A cream half-zip sweatshirt with a chest print and soft pink sweatpants. A sweet, comfortable set.',
     details: [['Material', 'SAMPLE: cotton fleece'], ['Fit', 'Relaxed'], ['Care', 'SAMPLE: wash inside out']],
     set: ['Cream half-zip sweatshirt', 'Pink sweatpants'],
@@ -320,7 +320,7 @@ window.PRODUCTS = {
   'set1 (22)': {
     name: 'Cream Sweatshirt & Black Pants',
     price: 310,
-    images: ['../pic/set1 (22).jpg'],
+    images: ['../pic/optimized/set1 (22).webp'],
     description: 'A cream sweatshirt with a small print, worn with black sweatpants and a red bag.',
     details: [['Material', 'SAMPLE: cotton fleece'], ['Fit', 'Oversized'], ['Care', 'SAMPLE: wash inside out']],
     set: ['Cream sweatshirt', 'Black sweatpants'],
@@ -335,7 +335,7 @@ window.PRODUCTS = {
   'set1 (23)': {
     name: 'Grey Wide Sweatpants',
     price: 180,
-    images: ['../pic/set1 (23).jpg'],
+    images: ['../pic/optimized/set1 (23).webp'],
     description: 'Wide-leg grey sweatpants with a drawstring waist. Soft, loose and easy to pair.',
     details: [['Material', 'SAMPLE: cotton fleece'], ['Fit', 'Wide leg'], ['Care', 'SAMPLE: machine wash cold']],
     set: ['Grey sweatpants'],
@@ -350,7 +350,7 @@ window.PRODUCTS = {
   'set1 (24)': {
     name: 'Black Wide Sweatpants',
     price: 180,
-    images: ['../pic/set1 (24).jpg'],
+    images: ['../pic/optimized/set1 (24).webp'],
     description: 'Wide-leg black sweatpants with a drawstring waist. A simple piece that goes with everything.',
     details: [['Material', 'SAMPLE: cotton fleece'], ['Fit', 'Wide leg'], ['Care', 'SAMPLE: machine wash cold']],
     set: ['Black sweatpants'],
